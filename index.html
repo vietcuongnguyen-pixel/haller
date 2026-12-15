@@ -42,7 +42,16 @@ html,body{margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-text-size-adjust:100%}
 .wrap{max-width:900px;margin:0 auto;padding:0 16px 60px}
 
-header{border-bottom:2px solid var(--accent);padding:30px 0 18px}
+header{border-bottom:2px solid var(--accent);padding:30px 0 18px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:start}
+header>*{grid-column:1}
+.brand{grid-column:2;grid-row:1 / span 4;align-self:start;display:block;line-height:0;flex:none}
+.brand img{width:92px;height:auto;display:block}
+@media (max-width:620px){
+  header{grid-template-columns:minmax(0,1fr) auto;gap:12px 14px}
+  .brand{grid-row:1 / span 2}
+  .brand img{width:62px}
+}
 .eyebrow{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 6px}
 h1{font-family:var(--f-display);font-weight:700;font-size:clamp(26px,5.5vw,36px);line-height:1.08;margin:0 0 10px;letter-spacing:-.015em;text-wrap:balance}
 .lede{margin:0;color:var(--muted);font-size:15.5px;max-width:62ch}
@@ -316,6 +325,8 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
   .vnmap{max-height:150mm}
   a{color:inherit;text-decoration:none}
   a[href^="http"]::after{content:" (" attr(href) ")";font-size:9px;color:#5d6b69;word-break:break-all}
+  .brand::after{content:none!important}
+  .brand img{width:76px}
   footer{break-before:avoid}
 }
 </style>
@@ -336,6 +347,10 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
 <div class="wrap">
 
 <header>
+  <a class="brand" href="https://info.talentwerkstatt.net" target="_blank" rel="noopener"
+     aria-label="Talentwerkstatt — Bildungsberatung, Webseite öffnen">
+    <img src="img/logo-talentwerkstatt.png" alt="Logo der Talentwerkstatt: Zahnrad mit Werkzeugen, Doktorhut und Handschlag, Schriftzug Bildungsberatung">
+  </a>
   <p class="eyebrow">Talentwerkstatt · Reiseempfehlung</p>
   <h1>Vietnam im Januar oder Februar</h1>
   <p class="lede">Für Herrn Jörg Haller. Anreise aus China, Ziel Ho-Chi-Minh-Stadt, fünf Tage im Land, Dazu Vorschläge für eine zweite Reise in die Mitte und den Norden.</p>
@@ -1440,7 +1455,7 @@ footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-si
 </section>
 
 <footer>
-  Zusammengestellt von Talentwerkstatt, Stand 6. Dezember 2026. Fotos aus Hội An und Đà Nẵng: eigene Aufnahmen. Karte Vietnams: eigene Zeichnung. Wetterangaben sind langjährige Mittelwerte, keine Vorhersage. Wechselkurs, Visaregeln und Feiertagstermine bitte vor der Buchung noch einmal prüfen.
+  Zusammengestellt von <a href="https://info.talentwerkstatt.net" target="_blank" rel="noopener">Talentwerkstatt</a>, Stand 15. Dezember 2026. Fotos aus Hội An und Đà Nẵng: eigene Aufnahmen. Karte Vietnams: eigene Zeichnung. Wetterangaben sind langjährige Mittelwerte, keine Vorhersage. Wechselkurs, Visaregeln und Feiertagstermine bitte vor der Buchung noch einmal prüfen.
 </footer>
 
 </div>
