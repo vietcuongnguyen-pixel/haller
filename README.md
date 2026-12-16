@@ -1,4 +1,4 @@
-# Reiseempfehlung Vietnam — Hallermühle GmbH
+# Reiseempfehlung Vietnam
 
 Statische Einzelseite mit Reiseempfehlung für eine Vietnamreise im Januar/Februar 2027.
 Zehn Kapitel als Reiter, dazu eine Druckfassung.
@@ -28,6 +28,11 @@ Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`.
 untereinander stehen — mit Inhaltsverzeichnis, Kapitelleiste auf jeder
 Seite, Lesezeichen und Seitenzahlen.
 
+## Personenbezug
+
+Der Empfänger ist nur mit den Initialen J.H. genannt. Auf dem Foto im
+Kapitel Hội An ist das Gesicht gepixelt.
+
 ## Bildrechte
 
 Eigene Aufnahmen: Hội An, Đà Nẵng, Saigon, der Maßanzug.
@@ -36,4 +41,4 @@ tragen deren Wasserzeichen. Die App-Logos sind Marken der jeweiligen Anbieter
 und stehen hier zur Wiedererkennung. Vor einer öffentlichen Veröffentlichung
 sind diese Rechte zu klären.
 
-Stand: 15. Dezember 2026
+Stand: 16. Dezember 2026
